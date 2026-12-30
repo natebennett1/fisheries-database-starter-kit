@@ -1,0 +1,5 @@
+HandlingID,FishCode,SpeciesName,CaughtOn,Station,LengthCM,TagCode,SampleCode,StockCode
+1,01,Steelhead,2026-04-01,Bend,52.0,T01,S01,A
+2,02,Chinook,2026-04-02,Bend,43.1,T02,S02,B
+3,03,Steelhead,2026-04-02,Bend,44.5,T03,,
+4,01,Steelhead,2026-05-01,Ridge,52.7,T04,S03,B

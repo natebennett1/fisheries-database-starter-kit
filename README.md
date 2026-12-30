@@ -6,6 +6,12 @@ All records, dates, station names and tag codes are synthetic. This teaching exa
 
 [Run the example](#run-the-example) · [Field dictionary](dictionary.md) · [Migration checklist](migration-checklist.md) · [Quality checks](checks.sql)
 
+## Migrate a Microsoft Access fisheries database to PostgreSQL
+
+Can you move a PIT tag database without changing the daily fish count? [Run the synthetic migration](migration/README.md) to follow nine exported rows through duplicate detection, fish identity matching and a four-row report comparison. The example deliberately tests a false zero and verifies that the failed import rolls back.
+
+With Node.js 22 and Docker running, use `node migration/run.mjs` from the repository root. On Windows with PowerShell 7 and Access DAO, add `--access` to build and read a temporary Access database first.
+
 ![A fish links captures and lab samples to PIT tags. Raw antenna reads join to mapped tags and the coverage calendar to produce a daily report.](diagram.svg)
 
 ## Expected report
