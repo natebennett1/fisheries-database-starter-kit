@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 492" role="img" aria-labelledby="title desc">
+<title id="title">From PIT tag reads to a daily fish count</title>
+<desc id="desc">Lab samples link to captures. Captures and tags link to fish. Join raw reads to tags and coverage. Unmapped reads stay available for review.</desc>
+<rect width="880" height="492" rx="14" fill="#081d38"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#fff">
+<text x="440" y="34" font-size="15" letter-spacing="2" fill="#75eee1">SYNTHETIC MONITORING DATA</text>
+<path d="M140 103H740V257H140M440 302V370" stroke="#73ead8" stroke-width="3" fill="none"/>
+<g transform="translate(25 58)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">Lab samples</text><text x="115" y="67" font-size="18" fill="#beecff">capture_id</text></g>
+<g transform="translate(325 58)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">Captures</text><text x="115" y="67" font-size="18" fill="#beecff">fish_id</text></g>
+<g transform="translate(625 58)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">Fish</text><text x="115" y="67" font-size="18" fill="#beecff">fish_id</text></g>
+<g transform="translate(625 212)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">PIT tags</text><text x="115" y="67" font-size="18" fill="#beecff">tag_id</text></g>
+<g transform="translate(325 212)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">Raw reads</text><text x="115" y="67" font-size="18" fill="#beecff">read_id</text></g>
+<g transform="translate(25 212)"><rect width="230" height="90" rx="8" fill="#153e70"/><text x="115" y="37" font-size="23" font-weight="600">Coverage</text><text x="115" y="67" font-size="18" fill="#beecff">site + UTC day</text></g>
+<g transform="translate(325 370)"><rect width="230" height="90" rx="8" fill="#0b625f"/><text x="115" y="37" font-size="23" font-weight="600">Daily report</text><text x="115" y="67" font-size="18" fill="#beecff">distinct fish</text></g>
+<text x="620" y="344" font-size="17" fill="#75eee1">Count once per site and day</text>
+<text x="140" y="400" font-size="17">No coverage</text><text x="140" y="428" font-size="18" fill="#75eee1">Unavailable</text>
+<text x="740" y="400" font-size="17">Unknown tag</text><text x="740" y="428" font-size="18" fill="#75eee1">Keep for review</text>
+</g></svg>

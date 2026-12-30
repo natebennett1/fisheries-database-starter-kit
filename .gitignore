@@ -1,0 +1,13 @@
+reconciled.csv
+.Rhistory
+.RData
+.Rproj.user/
+.env*
+*.dump
+*.bak
+*.accdb
+*.mdb
+*.xlsx
+.DS_Store
+Thumbs.db
+local/

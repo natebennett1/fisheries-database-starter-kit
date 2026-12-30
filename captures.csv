@@ -1,0 +1,5 @@
+capture_id,fish_id,day_utc,site,length_mm
+C01,F01,2026-04-01,Bend,520
+C02,F02,2026-04-02,Bend,431
+C03,F03,2026-04-02,Bend,445
+C04,F01,2026-05-01,Ridge,527

@@ -1,0 +1,11 @@
+# Pilot sign-off
+- [ ] Name the biologist who owns the report and the IT owner for backup and restore.
+- [ ] Inventory Access tables, queries, forms, macros, linked files and partner exports.
+- [ ] Save a read-only snapshot and an approved comparison report with its date range.
+- [ ] Map every ID to source program, effective dates and units. Document time zones and DST.
+- [ ] Define duplicate, retagging, outage and lab correction rules with reviewers.
+- [ ] Stage a repeat import. Confirm row counts and no extra events on rerun.
+- [ ] Trace anomalies to source rows and record reviewer, timestamp, rationale and previous value.
+- [ ] Compare every site-day and group subtotal. Resolve differences or document approved exceptions.
+- [ ] Test staff permissions, R exports and recovery from a backup.
+- [ ] Run in parallel, assign rollback criteria and obtain written approval before cutover.
